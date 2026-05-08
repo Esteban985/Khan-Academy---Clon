@@ -1,0 +1,37 @@
+.explorar:hover {
+    cursor: pointer;
+}
+
+.buscar:hover {
+    cursor: pointer;
+    border: solid blue 0.1rem;
+}
+
+.icono-khan:hover p{
+    cursor: pointer;
+    color: blue;
+}
+
+.donacion:hover, .sesion:hover {
+    cursor: pointer;
+    border-bottom: blue solid 0.2rem;
+}
+
+.registrar:hover {
+    cursor: pointer;
+    border: solid blue 0.3rem;
+}
+
+.contain-link:hover {
+    cursor: pointer;
+    background-color: rgba(34, 34, 212, 0.794);
+    color: white;
+    border-radius: 0.2rem;
+    border: solid 0.2rem rgb(16, 184, 206);
+}
+
+/* Efectos footer */
+.descrip-footer strong:hover {
+    cursor: pointer;
+    border-bottom: solid white 0.2rem;
+}

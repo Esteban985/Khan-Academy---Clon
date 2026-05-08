@@ -1,0 +1,694 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    font-size: 62.5%;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Ocultar lo que se muestra en desktop */
+.explorar, .buscar, .donacion, .sesion, .registrar, .img-section-1, .btn-sec-9-donacion, .grupo-1-desk, .grupo-2-desk {
+    display: none;
+}
+
+/* Configuracion de la barra del header */
+.head{
+    border-bottom: 0.1rem solid rgba(0, 0, 0, 0.206);
+}
+
+.barra-nav{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.icono-nav {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.9rem;
+    color: #1865f2;
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+}
+
+.icono-nav img{
+    width: 4rem;
+    height: 4rem;
+}
+
+.icono-nav p{
+    font-size: 1.8rem;
+    color: rgb(27, 27, 111);
+    font-weight: 600;
+}
+
+.icono-khan{
+    display: flex;
+    align-items: center;
+}
+
+.icons {
+    display: flex;
+    gap: 3rem;
+}
+
+/* Ajuste de la primera seccion del main */
+.section-1 {
+    display: flex;
+    flex-direction: column;
+    color: #21242c;
+    font-size: 1.3rem;
+    padding: 3rem;
+    justify-content: center;
+}
+
+.section-1 h2 {
+    margin-bottom: 3.2rem;
+}
+
+.contain-link{
+    display: flex;
+    align-items: center;
+    width: 27.2rem;
+    height: 7.2rem;
+    background-color: #edf3fe;
+    margin: 0 0 1.6rem;
+    padding: 0 1.6rem;
+    font-size: 1.5rem;
+    justify-content: space-between;
+    color: #1865f2;
+    font-weight: 600;
+    border: 0.1rem ridge #1864f242;
+}
+
+.section-1 p {
+    font-size: 1.6rem;
+    color: #21242c;
+}
+
+.section-1 a {
+    color: #1865f2;
+    font-weight: 600;
+}
+
+/* Ajustar la segunda seccion del main */
+.section-2 {
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    gap: 1.6rem;
+    color: #21242c;
+}
+
+.section-2 h1{
+    font-size: 4rem;
+}
+
+.section-2 span {
+    font-size: 2rem;
+}
+
+/* Ajustar la tercera seccion del main */
+.section-3 {
+    margin: 0 1.6rem;
+    padding: 1.6rem;
+    background-color: #f5f5f5;
+}
+
+.section-3 span img {
+    width: 3.4rem;
+    height: 3.4rem;
+    margin: 0 1.2rem 0 0;
+    border-radius: 2rem;
+}
+
+.section-3 span {
+    display: flex;
+    align-items: center;
+    font-size: 1.6rem;
+}
+
+.section-3 i {
+    font-size: 1.6rem;
+}
+
+.curso, .curso-no-linea-2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 0;
+    border-bottom: solid rgba(0, 0, 0, 0.328) 0.1rem;
+    font-weight: 500;
+}
+
+.curso-no-linea {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 0;
+    font-weight: 500;
+}
+
+/* Ajustar la cuarta seccion del main */
+.section-4 {
+    margin: 12.2rem 0 0;
+    padding: 0 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.section-4 h2 {
+    color: #21242c;
+    font-size: 3rem;
+    margin: -4rem 0 0.8rem;
+    padding: 4rem 0 8rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+.contain-descrip-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 12rem;
+}
+
+.contain-descrip-1 h3{
+    text-align: center;
+    font-weight: 500;
+}
+
+.contain-descrip-1 span {
+    text-align: center;
+}
+
+.section-4 img {
+    width: 10.6rem;
+    height: 10.4rem;
+}
+
+.section-4 h3 {
+    color: #21242c;
+    font-size: 2.5rem;
+    margin: 0 0 1.2rem;
+}
+
+.section-4 span {
+    color: #21242c;
+    font-size: 1.4rem;
+}
+
+/* Ajustar la quinta seccion del main */
+.section-5 {
+    margin: 0 0 16.5rem;
+    padding: 0 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.3rem;
+}
+
+.section-5 img {
+    width: 23.2rem;
+    height: 19.15rem;
+}
+
+.section-5 span {
+    display: block;
+    color: #21242c;
+    font-size: 1.4rem;
+    margin: 0 0 3.7rem;
+}
+
+.section-5 h2 {
+    color: #21242c;
+    font-size: 2.6rem;
+    font-weight: 500;
+}
+
+.section-5 p {
+    color: #21242c;
+    font-size: 1.4rem;
+    margin: 2.6rem 0 4.2rem;
+}
+
+.section-5 div a {
+    display: flex;
+    background-color: #1865f2;
+    width: 18rem;
+    height: 4rem;
+    border-radius: 0.3rem;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* Ajustar la sexta seccion del main */
+.section-6 {
+    margin: 0 0 16.5rem;
+    padding: 0 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.3rem;
+}
+
+.section-6 img {
+    width: 23.2rem;
+    height: 19.15rem;
+}
+
+.section-6 span {
+    display: block;
+    color: #21242c;
+    font-size: 1.4rem;
+    margin: 0 0 3.7rem;
+}
+
+.section-6 h2 {
+    color: #21242c;
+    font-size: 2.7rem;
+    font-weight: 500;
+}
+
+.section-6 p {
+    color: #21242c;
+    font-size: 1.4rem;
+    margin: 2.6rem 0 4.2rem;
+}
+
+.section-6 div a {
+    display: flex;
+    background-color: #1865f2;
+    width: 18rem;
+    height: 4rem;
+    border-radius: 0.3rem;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* Ajustar la septima seccion del main */
+.section-7 {
+    color: #21242c;
+    font-size: 2.4rem;
+    padding: 2.4rem 4.8rem 0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.dentro-seccion-7 {
+    display: flex;
+    width: 100%;
+    justify-content: end;
+    margin: 1.6rem 0;
+    padding: 1.6rem 1.4rem;
+}
+
+.nombre-1 {
+    color: #21242c;
+    font-size: 1.3rem;
+    font-weight: 800;
+}
+
+.contain-nombre-img{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: center;
+}
+
+.region {
+    font-size: 1.4rem;
+}
+
+.section-7 img {
+    width: 10.2rem;
+    height: 10.786rem;
+    padding-left: 1.5rem;
+}
+
+/* Ajustar la octava seccion del main */
+.section-8 {
+    margin: 0 0 16.5rem;
+    padding: 0 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.img-section-8 {
+    display: flex;
+    justify-content: center;
+}
+
+.img-section-8 {
+    width: 100%;
+}
+
+.img-section-8 img {
+    width: 23.2rem;
+    height: 16.663rem;
+}
+
+.text-section-8 {
+    color: #21242ca3;
+    font-size: 1.4rem;
+    margin: 0 0 3.7rem;
+}
+
+.text-section-8 span {
+    display: block;
+    margin: 0 0 3.7rem;
+}
+
+.text-section-8 h2 {
+    color: #21242c;
+    font-size: 3rem;
+}
+
+.text-section-8 p {
+    color: #21242c;
+    font-size: 1.2rem;
+    line-height: 2.2rem;
+    margin: 2.6rem 0 4.2rem 0;
+}
+
+.text-section-8 div a {
+    display: flex;
+    background-color: #1865f2;
+    width: 18rem;
+    height: 4rem;
+    border-radius: 0.3rem;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* Ajustar la novena seccion del main */
+.section-9 {
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 16.6rem;
+    margin: 0 auto;
+}
+
+.section-9 img {
+    position: absolute;
+    z-index: -1;
+    top: 10rem;
+    height: 25rem;
+    width: 29em;
+    margin: 0 auto;
+}
+
+.section-9 h2 {
+    font-size: 3rem;
+    padding: 0 5rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+.contain-btn-sec-9 {
+    margin-top: 16px;
+    padding-top: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.btn-sec-9 div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 28.8rem;
+    height: 5.4rem;
+    background-color: #1865f2;
+    margin: 0 0 0.8rem;
+    padding: 0 3.2rem;
+    font-size: 2rem;
+    color: white;
+    font-weight: 500;
+    border-radius: 0.5rem;
+}
+
+.btn-sec-9-blanco {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 0 0.8rem;
+    padding: 0 1.6rem;
+    font-size: 2rem;
+    color: #1865f2;
+    font-weight: 500;
+    background-color: white;
+    width: 28.8rem;
+    height: 4rem;
+    border: 0.1rem solid rgba(0, 0, 0, 0.274);
+}
+
+/* Ajustar la seccion diez del main */
+.section-10 {
+    margin-top: 35rem;
+    padding: 9rem 4rem 2.2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.section-10 h2 {
+    font-size: 2.2rem;
+    font-weight: 300;
+}
+
+.contain-img-sec-10 {
+    margin: 0 2.4rem;
+    padding: 5.8rem 0 0;
+    width: auto;
+}
+
+.patro-img {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5.8rem;
+}
+
+.patro-1 {
+    width: 16.5rem;
+    height: 1.7rem;
+}
+
+.patro-2 {
+    width: 15.25rem;
+    height: 2.6rem;
+}
+
+.patro-3 {
+    width: 14.4rem;
+    height: 1.6rem;
+}
+
+.patro-4 {
+    width: 17.4rem;
+    height: 3.5rem;
+}
+
+.patro-5 {
+    width: 12.2rem;
+    height: 3.9rem;
+}
+
+.patro-6 {
+    width: 19.2rem;
+    height: 1.75rem;
+}
+
+.patro-7 {
+    width: 13.9rem;
+    height: 1.4rem;
+}
+
+.patro-8 {
+    width: 13.4rem;
+    height: 2.75rem;
+}
+
+/* Ajuste del foter */
+footer {
+    background-color: #0b2149;
+    padding: 0 2rem;
+}
+
+.descrip-footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.descrip-footer p {
+    font-size: 1.6rem;
+    color: #8295ba;
+    padding: 0 0 3rem;
+    text-align: center;
+}
+
+.descrip-footer strong {
+    color: #ffffff;
+}
+
+.para-columna {
+    display: flex;
+    margin-top: 5rem;
+    justify-content: center;
+}
+
+.para-columna ul {
+    list-style: none;
+}
+
+.primera-columna {
+    color: #ffffff;
+    font-size: 1.2rem;
+}
+
+.primera-columna li {
+    padding: 0 1rem 1rem 0;
+}
+
+
+.segunda-columna {
+    color: #ffffff;
+    font-size: 1.2rem;
+}
+
+.segunda-columna li {
+    padding: 0 1rem 1rem 0;
+}
+
+.segunda-columna span {
+    color: #8295ba;
+}
+
+.logo-1 {
+    width: 10rem;
+    height: 3.342rem;
+}
+
+.logo-2 {
+    width: 10rem;
+    height: 2.972rem;
+}
+
+.para-espacio-arriba-abajo {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.para-abajo {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.fila-1 {
+    display: flex;
+    justify-content: center;
+}
+
+.fila-1 span {
+    color: #8295ba;
+    padding-right: 1rem;
+}
+
+.fila-1 button {
+    border: none;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: end;
+    background-color: #0b2149;
+    color: #ffffff;
+    gap: 0.5rem;
+}
+
+.fila-2 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 1.2rem;
+}
+
+.fila-2 span {
+    font-size: 1.2rem;
+    color: #8295ba;
+}
+
+.fila-2 img {
+    width: 1.3rem;
+    height: 1.2rem;
+    margin: 0.1rem 0.6rem 0 0;
+}
+
+.fila-2 div {
+    display: flex;
+    align-items: end;
+}
+
+.pais {
+    font-size: 1.2rem;
+    color: #ffffff !important;
+}
+
+.final-foot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5rem;
+}
+
+.final-foot div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.logo {
+    margin-top: 1.2rem;
+}
+
+.final-foot span {
+    color: #8295ba;
+    font-size: 1.2rem;
+}
+
+.desc {
+    color: #ffffff;
+    font-size: 1.2rem;
+}
+
+.logo {
+    font-size: 2.4rem;
+    color: #ffffff;
+    display: flex;
+    gap: 1.5rem;
+}
